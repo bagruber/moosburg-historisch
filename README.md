@@ -4,7 +4,7 @@
 Topographische Karte 1:25 000, Blatt 7537 Moosburg a.d.Isar, von 1960 bis 2008
 — dazu die Gegenwart. Eine Zeitschiene mit echten Jahresabständen blendet von
 Ausgabe zu Ausgabe, und die Stadt wächst unter dem Schieber. Mobile-first,
-rein statisch, ohne Tracking.
+rein statisch, ohne Cookies.
 
 🔗 **Live:** [bagruber.github.io/moosburg-historisch](https://bagruber.github.io/moosburg-historisch/)
 · auch unter [moosburg.eu/data/historisch/](https://moosburg.eu/data/historisch/)
@@ -12,7 +12,7 @@ rein statisch, ohne Tracking.
 > ⚠️ **Hinweis:** Dieses Projekt ist eine **private Eigenentwicklung**, kein
 > offizielles Angebot einer Behörde. Wünsche und Bug-Reports gerne als
 > [GitHub-Issue](https://github.com/bagruber/moosburg-historisch/issues).
-> Keine Datenerfassung, kein Tracking, keine Cookies.
+> Keine Cookies. Auf moosburg.eu werden die Aufrufe gezählt, was dabei festgehalten wird, steht unter [moosburg.eu/datenschutz](https://moosburg.eu/datenschutz/).
 
 ## Die Karten
 

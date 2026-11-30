@@ -16,7 +16,7 @@ Repo. Was bleibt, gilt nur hier:
   in Commits, nicht im README, nicht in der App.
 - Sprache: UI-Texte und Doku deutsch, Code-Bezeichner deutsch oder englisch,
   aber innerhalb einer Datei einheitlich.
-- Kein Tracking, keine Cookies, kein `localStorage`/`sessionStorage`.
+- Keine Cookies, kein `localStorage`/`sessionStorage`. Gezählt wird nur über die Zählung von moosburg.eu (`PLATTFORM.md`).
 
 ---
 

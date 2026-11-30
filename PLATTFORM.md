@@ -31,13 +31,13 @@ Kacheln und das gemeinsame FTP-Konto: läuft parallel ein anderer Deploy, nimmt
 Hostinger die Verbindung erst nach Minuten an, und der Lauf endete genau daran
 schon einmal mit `Timeout (control socket)`.
 
-## Offen: Zählung einbinden
+## Zählung
 
-Die Zeile `<script src="/assets/zaehler.js" defer></script>` fehlt noch vor
-`</body>` in `index.html`, mit absolutem Pfad. Die App hat nur eine Ansicht, der
-Aufruf beim Laden genügt, ein Routenwechsel ist nicht zu melden. Auf GitHub
-Pages läuft der Aufruf absichtlich ins Leere, damit die Pages-Zwillinge die
-Zahlen nicht verdoppeln.
+`index.html` bindet vor `</body>` die Zählung von moosburg.eu ein,
+`<script src="/assets/zaehler.js" defer></script>`, mit absolutem Pfad. Die App
+hat nur eine Ansicht, der Aufruf beim Laden genügt, ein Routenwechsel ist nicht
+zu melden. Auf GitHub Pages läuft der Aufruf absichtlich ins Leere, damit die
+Pages-Zwillinge die Zahlen nicht verdoppeln.
 
 Warum die Zählung ohne Einwilligungsbanner auskommt, und warum deshalb hier
 niemals eine Sitzungs-ID in `sessionStorage` oder `localStorage` nachgerüstet
