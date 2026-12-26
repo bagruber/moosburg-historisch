@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "build:hostinger": "tsc -b && vite build --base=/data/historisch/",
     "preview": "vite preview",
+    "rauchtest": "node scripts/rauchtest.mjs",
     "typecheck": "tsc -b --noEmit",
     "data": "python etl/georef.py && python etl/kacheln.py"
   },
@@ -27,6 +28,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "playwright-core": "^1.65.1",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
     "vite": "^8.3.8"
